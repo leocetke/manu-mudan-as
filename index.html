@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="index, follow">
+  
+  <!-- SEO Meta Tags -->
+  <title>Mudanças Manu | Mudanças e Transportes Rápidos em Portugal</title>
+  <meta name="description" content="Precisa de mudar de casa ou escritório sem stress? A Mudanças Manu garante transportes rápidos, embalamento seguro e montagem profissional em todo o país. Peça o seu orçamento gratuito!">
+  <meta name="keywords" content="mudanças manu, carrinha de mudanças, mudanças lisboa, mudanças portugal, desmontagem de moveis, transportes rapidos, orçamento mudanças">
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Mudanças Manu | Mudanças e Transportes Rápidos em Portugal">
+  <meta property="og:description" content="Equipa profissional disponível 24h por dia. Cuidamos da tua mudança com segurança total e orçamento transparente sem surpresas.">
+  <meta property="og:image" content="public/hero-moving.png">
+  
+  <!-- Favicon / Estilos -->
+  <link rel="stylesheet" href="style.css">
+  
+  <!-- FontAwesome para Ícones Simples (SVG inline preferível, mas usaremos SVG inline diretamente no código para performance máxima) -->
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <div class="container header-container">
+      <!-- Logo com fallback automático via JS -->
+      <a href="#" class="logo-area" aria-label="Mudanças Manu Home">
+        <img class="logo-img" src="public/logo.webp" alt="Mudanças Manu" id="logoImg">
+      </a>
+      
+      <div class="header-cta">
+        <a href="tel:+351931155320" class="btn-header" aria-label="Ligar para Mudanças Manu">
+          <!-- Icon de Telefone em SVG -->
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+          <span>Ligar Agora (931 155 320)</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    
+    <!-- HERO SECTION (PRIMEIRA DOBRA) -->
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <!-- Texto da Hero -->
+        <div class="hero-text">
+          <div class="badge-trust">Equipa profissional disponível 24h por dia</div>
+          <h1 class="hero-title">
+            Mudanças e Transportes Rápidos em Portugal <span>Sem Stress e 100% Seguros</span>
+          </h1>
+          <p class="hero-subtitle">
+            Evite a dor de cabeça de mudar de casa. A nossa equipa experiente cuida de tudo: desde a desmontagem cuidadosa à montagem perfeita no seu novo destino.
+          </p>
+          
+          <ul class="hero-points">
+            <li>
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              Seguro de Carga Incluído
+            </li>
+            <li>
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              Desmontagem de Móveis
+            </li>
+            <li>
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              Carrinhas Próprias
+            </li>
+            <li>
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              Orçamento Sem Custos
+            </li>
+          </ul>
+        </div>
+
+        <!-- Formulário da Hero -->
+        <div class="hero-form-container">
+          <h2 class="hero-form-title">Solicitar Orçamento Grátis</h2>
+          <p class="hero-form-subtitle">Receba uma estimativa rápida no seu telemóvel</p>
+          
+          <form id="leadForm" class="lead-form" novalidate>
+            <div class="form-group">
+              <span class="form-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+              </span>
+              <input type="text" id="clientName" class="form-control" placeholder="O seu Nome Completo" required>
+            </div>
+
+            <div class="form-group">
+              <span class="form-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+              </span>
+              <input type="tel" id="clientPhone" class="form-control" placeholder="Telemóvel (ex: 931155320)" required>
+            </div>
+
+            <div class="form-group">
+              <span class="form-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+              </span>
+              <input type="text" id="clientOrigin" class="form-control" placeholder="Local de Origem (Cidade / Código Postal)" required>
+            </div>
+
+            <div class="form-group">
+              <span class="form-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon></svg>
+              </span>
+              <input type="text" id="clientDest" class="form-control" placeholder="Local de Destino (Cidade / Código Postal)" required>
+            </div>
+
+            <div class="form-group">
+              <span class="form-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"></rect><rect x="14" y="3" width="7" height="7"></rect><rect x="14" y="14" width="7" height="7"></rect><rect x="3" y="14" width="7" height="7"></rect></svg>
+              </span>
+              <select id="clientService" class="form-control" required>
+                <option value="" disabled selected>Escolha o tipo de serviço</option>
+                <option value="completa">Mudança Residencial Completa (Embalamento + Transporte + Montagem)</option>
+                <option value="transporte">Apenas Transporte de Bens</option>
+                <option value="escritorio">Mudança de Escritório / Comercial</option>
+                <option value="montagem">Apenas Desmontagem e Montagem de Móveis</option>
+              </select>
+            </div>
+
+            <button type="submit" class="btn-submit">
+              <span>Solicitar Orçamento via WhatsApp</span>
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </button>
+            
+            <div class="form-footer">
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+              Os seus dados estão seguros e serão usados apenas para contacto comercial.
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- GRADE DE SERVIÇOS PRESTADOS -->
+    <section class="services section-padding" id="servicos">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">O que fazemos</span>
+          <h2 class="section-title">Serviços Profissionais Adaptados à sua Medida</h2>
+          <p class="section-description">Cuidamos de cada etapa do processo para que não tenha de levantar um único dedo.</p>
+        </div>
+
+        <div class="services-grid">
+          <!-- Serviço 1: Carregamento -->
+          <div class="service-card">
+            <div class="service-icon">
+              <!-- Icon de Box/Caixa -->
+              <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="16.5" y1="9.4" x2="7.5" y2="4.21"></line><polygon points="12 22.08 12 12 3 6.92 3 17.08 12 22.08"></polygon><polygon points="12 12 21 6.92 21 17.08 12 22.08"></polygon><polygon points="12 12 3 6.92 12 1.84 21 6.92 12 12"></polygon></svg>
+            </div>
+            <span class="service-quote">Carregamento Profissional</span>
+            <h3 class="service-title">Cuidamos da tua encomenda como se fosse nossa!</h3>
+            <p class="service-description">
+              Manuseamento cuidadoso e embalamento técnico utilizando materiais de alta qualidade para garantir que os seus bens chegam intactos.
+            </p>
+            <a href="#home" class="btn-service-cta">
+              Pedir Orçamento
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </a>
+          </div>
+
+          <!-- Serviço 2: Viagem -->
+          <div class="service-card">
+            <div class="service-icon">
+              <!-- Icon de Truck/Carrinha -->
+              <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="3" width="15" height="13"></rect><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"></polygon><circle cx="5.5" cy="18.5" r="2.5"></circle><circle cx="18.5" cy="18.5" r="2.5"></circle></svg>
+            </div>
+            <span class="service-quote">Transporte Rápido</span>
+            <h3 class="service-title">Transporte com confiança e responsabilidade!</h3>
+            <p class="service-description">
+              Deslocação em carrinhas de mudanças modernas, com sistemas de fixação de carga para evitar qualquer movimento ou dano durante a viagem.
+            </p>
+            <a href="#home" class="btn-service-cta">
+              Pedir Orçamento
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </a>
+          </div>
+
+          <!-- Serviço 3: Montagem -->
+          <div class="service-card">
+            <div class="service-icon">
+              <!-- Icon de Chave de Fendas/Martelo -->
+              <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path></svg>
+            </div>
+            <span class="service-quote">Desmontagem & Montagem</span>
+            <h3 class="service-title">Tratamos de tudo do início ao fim.</h3>
+            <p class="service-description">
+              Não se preocupe com camas, roupeiros ou secretárias. Desmontamos na origem e deixamos tudo perfeitamente montado no seu novo espaço.
+            </p>
+            <a href="#home" class="btn-service-cta">
+              Pedir Orçamento
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </a>
+          </div>
+
+          <!-- Serviço 4: Produto Final -->
+          <div class="service-card">
+            <div class="service-icon">
+              <!-- Icon de Home/Check -->
+              <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg>
+            </div>
+            <span class="service-quote">Espaço Pronto a Habitar</span>
+            <h3 class="service-title">Pronto para uso! Queres um serviço assim? Fala connosco</h3>
+            <p class="service-description">
+              Entregamos a sua nova casa ou escritório totalmente operacional. Arrumação no sítio correto para que possa usufruir de imediato sem chatices.
+            </p>
+            <a href="https://wa.me/351931155320?text=Ol%C3%A1%20Mudan%C3%A7as%20Manu!%20Vi%20o%20site%20e%20gostaria%20de%20um%20servi%C3%A7o%20completo%20pronto%20a%20usar.%20Podemos%20falar%3F" target="_blank" class="btn-service-cta">
+              Falar pelo WhatsApp
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- POR QUE ESCOLHER A MUDANÇAS MANU? -->
+    <section class="features section-padding" id="diferenciais">
+      <div class="container features-grid">
+        <!-- Visual Column (Imagem Gerada por IA) -->
+        <div class="features-visual">
+          <div class="image-mask">
+            <img src="public/hero-moving.png" alt="Profissionais da Mudanças Manu a carregar carrinha de mudanças" id="featuresImg">
+          </div>
+          <div class="visual-badge">
+            <span class="number">100%</span>
+            <span class="label">Clientes Satisfeitos</span>
+          </div>
+        </div>
+
+        <!-- Conteúdo Diferenciais -->
+        <div class="features-list">
+          <div class="section-header" style="text-align: left; margin: 0 0 1.5rem 0;">
+            <span class="section-tag">Diferenciais</span>
+            <h2 class="section-title">Por que escolher a Mudanças Manu?</h2>
+            <p class="section-description">A nossa reputação baseia-se no rigor, rapidez e simpatia ao lidar com o que mais valoriza.</p>
+          </div>
+
+          <!-- Diferencial 1 -->
+          <div class="feature-item">
+            <div class="feature-check">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="1" x2="12" y2="23"></line><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg>
+            </div>
+            <div class="feature-content">
+              <h3 class="feature-title">Orçamento Sem Compromisso</h3>
+              <p class="feature-desc">Oferecemos preços transparentes e justos adaptados à sua necessidade. Sem surpresas nem taxas de última hora.</p>
+            </div>
+          </div>
+
+          <!-- Diferencial 2 -->
+          <div class="feature-item">
+            <div class="feature-check">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+            </div>
+            <div class="feature-content">
+              <h3 class="feature-title">Segurança Total</h3>
+              <p class="feature-desc">Cuidado extremo no manuseamento dos seus móveis, eletrónicos e objetos frágeis. Seguro de transporte para a sua paz de espírito.</p>
+            </div>
+          </div>
+
+          <!-- Diferencial 3 -->
+          <div class="feature-item">
+            <div class="feature-check">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="3" width="15" height="13"></rect><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"></polygon><circle cx="5.5" cy="18.5" r="2.5"></circle><circle cx="18.5" cy="18.5" r="2.5"></circle></svg>
+            </div>
+            <div class="feature-content">
+              <h3 class="feature-title">Carrinhas Equipadas</h3>
+              <p class="feature-desc">Dispomos de uma frota de carrinhas de mudanças modernas prontas para responder a qualquer volume e distância com rapidez.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PERGUNTAS FREQUENTES (FAQ) -->
+    <section class="faq section-padding" id="faq">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Dúvidas</span>
+          <h2 class="section-title">Perguntas Frequentes</h2>
+          <p class="section-description">Esclareça as principais dúvidas e faça a sua mudança com total segurança e informação.</p>
+        </div>
+
+        <div class="faq-container">
+          <!-- FAQ 1 -->
+          <div class="faq-item">
+            <button class="faq-header" aria-expanded="false">
+              <span>Como é calculado o valor da mudança?</span>
+              <span class="faq-arrow">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+              </span>
+            </button>
+            <div class="faq-content">
+              <p>O preço é calculado com base em alguns fatores principais: o volume de bens a transportar (número e tamanho de móveis/caixas), a distância em quilómetros entre a origem e o destino, o piso dos edifícios e a facilidade de acesso (se há elevadores ou se é necessário transporte pelas escadas), além de eventuais serviços extra solicitados, como desmontagem/montagem de móveis e embalamento.</p>
+            </div>
+          </div>
+
+          <!-- FAQ 2 -->
+          <div class="faq-item">
+            <button class="faq-header" aria-expanded="false">
+              <span>Vocês fornecem as caixas de embalamento?</span>
+              <span class="faq-arrow">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+              </span>
+            </button>
+            <div class="faq-content">
+              <p>Sim! Podemos fornecer todas as caixas de cartão de alta resistência (duplo), plástico-bolha, fitas adesivas, cabides específicos para vestuário e mantas protetoras. Se preferir, a nossa equipa pode tratar de todo o embalamento dos seus bens antes do dia da mudança para lhe poupar tempo e esforço.</p>
+            </div>
+          </div>
+
+          <!-- FAQ 3 -->
+          <div class="faq-item">
+            <button class="faq-header" aria-expanded="false">
+              <span>Fazem mudanças fora de Lisboa?</span>
+              <span class="faq-arrow">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+              </span>
+            </button>
+            <div class="faq-content">
+              <p>Sim, com toda a certeza! Realizamos mudanças e transporte de bens para qualquer região de Portugal Continental. A nossa base operacional está em Lisboa, mas fazemos rotas nacionais frequentemente. Entre em contacto connosco para saber a nossa disponibilidade para a sua região.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA FINAL (FECHO DE VENDAS) -->
+    <section class="cta-final section-padding">
+      <div class="container cta-final-container">
+        <h2 class="cta-title">Mude Sem Complicações e em Segurança!</h2>
+        <p class="cta-desc">Fale diretamente connosco agora e garanta a sua data antes que a nossa agenda semanal esteja completa.</p>
+        
+        <a href="https://wa.me/351931155320?text=Ol%C3%A1%20Mudan%C3%A7as%20Manu!%20Gostaria%20de%20agendar%20uma%20mudan%C3%A7a%20ou%20pedir%20informa%C3%A7%C3%B5es.%20Podemos%20falar%3F" target="_blank" class="btn-whatsapp-cta" aria-label="Enviar mensagem no WhatsApp para Mudanças Manu">
+          <!-- WhatsApp Icon -->
+          <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
+          <span>Falar no WhatsApp Agora</span>
+        </a>
+        
+        <div class="cta-meta">
+          <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+          Equipa disponível para resposta imediata
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FLOATING WHATSAPP BUTTON (Apenas para telemóveis e utilizadores que preferem chat rápido) -->
+  <a href="https://wa.me/351931155320?text=Ol%C3%A1%20Mudan%C3%A7as%20Manu!%20Gostaria%20de%20solicitar%20um%20or%C3%A7amento%20para%20uma%20mudan%C3%A7a.%20Podemos%20falar%3F" class="whatsapp-float" target="_blank" aria-label="Falar no WhatsApp" title="Falar no WhatsApp">
+    <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
+  </a>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container footer-grid">
+      <!-- Coluna 1: Sobre -->
+      <div class="footer-col">
+        <div class="logo-area" style="max-height: 50px;">
+          <!-- Inline SVG para rodapé ou mesmo id com fallback -->
+          <img class="logo-img" src="public/logo.webp" alt="Mudanças Manu" id="footerLogo">
+        </div>
+        <p class="footer-tagline">
+          Serviço de mudanças de confiança em Lisboa e Portugal Continental. Segurança, rapidez e tranquilidade na hora de mudar.
+        </p>
+      </div>
+
+      <!-- Coluna 2: Links Úteis -->
+      <div class="footer-col">
+        <h3 class="footer-title">Links Úteis</h3>
+        <ul class="footer-links">
+          <li><a href="#servicos">Os Nossos Serviços</a></li>
+          <li><a href="#diferenciais">Diferenciais</a></li>
+          <li><a href="#faq">Perguntas Frequentes</a></li>
+          <li><a href="#home">Solicitar Orçamento</a></li>
+        </ul>
+      </div>
+
+      <!-- Coluna 3: Contactos -->
+      <div class="footer-col">
+        <h3 class="footer-title">Contactos</h3>
+        <ul class="footer-contact-info">
+          <li>
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+            <span>+351 931 155 320</span>
+          </li>
+          <li>
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+            <span>Aberto 24 Horas / 7 Dias por Semana</span>
+          </li>
+          <li>
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+            <span>Lisboa, Portugal Continental</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Direitos Autorais & Notas de Privacidade -->
+    <div class="container footer-bottom">
+      <p>Mudanças Manu © 2026. Todos os direitos reservados.</p>
+      <div class="footer-legal-links">
+        <a href="#" data-modal="modalPrivacy">Política de Privacidade</a>
+        <a href="#" data-modal="modalTerms">Termos de Utilização</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MODAL DE PRIVACIDADE -->
+  <div class="modal" id="modalPrivacy">
+    <div class="modal-content">
+      <button class="modal-close" aria-label="Fechar">&times;</button>
+      <h3 class="modal-title">Política de Privacidade</h3>
+      <div class="modal-body">
+        <p>A privacidade do utilizador é de extrema importância para nós. Esta política descreve como tratamos os seus dados pessoais obtidos através da nossa landing page.</p>
+        <p><strong>Recolha de Dados:</strong> Quando submete o formulário de orçamento, recolhemos o seu nome, telemóvel, origem, destino e tipo de serviço. Estes dados são compilados e enviados de forma voluntária por si para a nossa conta de WhatsApp oficial.</p>
+        <p><strong>Utilização dos Dados:</strong> Os seus dados são utilizados estritamente para o cálculo do orçamento de mudança e para entrar em contacto consigo para o agendamento do serviço. Não partilhamos as suas informações pessoais com terceiros.</p>
+        <p><strong>Consentimento:</strong> Ao carregar no botão "Solicitar Orçamento via WhatsApp", concorda que a nossa equipa possa receber a sua mensagem de telemóvel contendo estas informações.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL DE TERMOS -->
+  <div class="modal" id="modalTerms">
+    <div class="modal-content">
+      <button class="modal-close" aria-label="Fechar">&times;</button>
+      <h3 class="modal-title">Termos de Utilização</h3>
+      <div class="modal-body">
+        <p>Ao aceder e utilizar este website, o utilizador concorda com os seguintes termos e condições:</p>
+        <p><strong>Exatidão dos Dados:</strong> O utilizador é responsável por fornecer informações corretas (como morada de origem, destino e telemóvel válido) no formulário, a fim de garantir um orçamento exato.</p>
+        <p><strong>Orçamento Estimativo:</strong> Os orçamentos iniciais fornecidos por via digital ou telefónica constituem uma estimativa comercial. O valor final pode ser ajustado caso as condições reais no local de mudança (como volumes adicionais ou dificuldades severas de acesso não declaradas) difiram das fornecidas inicialmente.</p>
+        <p><strong>Agendamentos:</strong> A aceitação de um orçamento não garante a reserva automática do dia. A data do serviço só é validada após confirmação de disponibilidade formal por parte da equipa Mudanças Manu via WhatsApp ou chamada telefónica.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Carrega scripts -->
+  <script src="script.js"></script>
+</body>
+</html>
